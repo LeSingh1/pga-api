@@ -1,17 +1,17 @@
 {
   "sport": "golf",
   "league": "pga",
-  "date": "20261124",
+  "date": "20261203",
   "count": 1,
   "games": [
     {
-      "id": "401850981",
-      "name": "The RSM Classic",
-      "shortName": "The RSM Classic",
-      "date": "2026-11-19T05:00Z",
-      "state": "post",
-      "status": "Complete",
-      "completed": true,
+      "id": "401850982",
+      "name": "Hero World Challenge",
+      "shortName": "Hero World Challenge",
+      "date": "2026-12-03T05:00Z",
+      "state": "pre",
+      "status": "12/3 - 12:00 AM EST",
+      "completed": false,
       "home": null,
       "away": null
     }
