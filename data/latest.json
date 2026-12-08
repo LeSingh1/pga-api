@@ -1,7 +1,7 @@
 {
   "sport": "golf",
   "league": "pga",
-  "date": "20261206",
+  "date": "20261207",
   "count": 1,
   "games": [
     {
@@ -9,9 +9,9 @@
       "name": "Hero World Challenge",
       "shortName": "Hero World Challenge",
       "date": "2026-12-03T05:00Z",
-      "state": "in",
-      "status": "Round 4 - In Progress",
-      "completed": false,
+      "state": "post",
+      "status": "Complete",
+      "completed": true,
       "home": null,
       "away": null
     }
