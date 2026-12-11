@@ -1,16 +1,16 @@
 {
   "sport": "golf",
   "league": "pga",
-  "date": "20261207",
+  "date": "20261211",
   "count": 1,
   "games": [
     {
-      "id": "401850982",
-      "name": "Hero World Challenge",
-      "shortName": "Hero World Challenge",
-      "date": "2026-12-03T05:00Z",
+      "id": "401909147",
+      "name": "PGA Tour Q-School presented by Korn Ferry",
+      "shortName": "PGA Tour Q-School presented by Korn Ferry",
+      "date": "2026-12-10T05:00Z",
       "state": "post",
-      "status": "Complete",
+      "status": "Round 1 - Play Complete",
       "completed": true,
       "home": null,
       "away": null
