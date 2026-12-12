@@ -1,7 +1,7 @@
 {
   "sport": "golf",
   "league": "pga",
-  "date": "20261211",
+  "date": "20261212",
   "count": 1,
   "games": [
     {
@@ -10,7 +10,7 @@
       "shortName": "PGA Tour Q-School presented by Korn Ferry",
       "date": "2026-12-10T05:00Z",
       "state": "post",
-      "status": "Round 1 - Play Complete",
+      "status": "Round 2 - Play Complete",
       "completed": true,
       "home": null,
       "away": null
